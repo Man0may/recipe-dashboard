@@ -14,6 +14,8 @@ flowchart LR
     D --> E[(S3: cleaned data)]
     E --> F[Athena SQL]
     F --> G[QuickSight dashboard]
+    G ~~~ P["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]:::hidden
+    classDef hidden fill:none,stroke:none,color:transparent
 ```
 
 1. **Lambda** requests recipes and tags from the Tasty API and saves the raw JSON to S3.
